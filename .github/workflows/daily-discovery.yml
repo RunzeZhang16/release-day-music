@@ -1,0 +1,76 @@
+name: Daily discovery
+
+on:
+  schedule:
+    # 16:00 UTC = 00:00 Asia/Shanghai
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Target release date (YYYY-MM-DD); defaults to T-1 in Asia/Shanghai'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Scan T-1 releases
+        id: scan
+        env:
+          TARGET_DATE: ${{ github.event.inputs.target_date }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MAX_CALLS: ${{ vars.AI_MAX_CALLS }}
+          NEW_ARTIST_MIN_SOURCE_PLATFORMS: ${{ vars.NEW_ARTIST_MIN_SOURCE_PLATFORMS }}
+        run: node scripts/discover-daily.mjs
+
+      - name: Upload discovery report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-discovery-${{ steps.scan.outputs.date || 'unknown' }}
+          path: reports/daily
+          if-no-files-found: warn
+
+      - name: Verify production build
+        if: steps.scan.outputs.added_count != '0'
+        run: npm run build
+
+      - name: Commit auto-added releases
+        if: steps.scan.outputs.added_count != '0'
+        env:
+          ADDED_COUNT: ${{ steps.scan.outputs.added_count }}
+          REPORT_DATE: ${{ steps.scan.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/auto-releases.json src/data/auto-artists.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: auto-add ${ADDED_COUNT} daily release(s) (${REPORT_DATE})"
+          git push
