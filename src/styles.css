@@ -2084,6 +2084,94 @@ svg {
   border-top: 1.5px solid var(--ink);
 }
 
+/* Previous issue shown below a short current issue */
+.previous-issue {
+  margin-top: 52px;
+}
+
+.previous-issue__divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 15px;
+  margin-bottom: 24px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+.previous-issue__divider-label {
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.previous-issue__divider-rule {
+  height: 1px;
+  flex: 1;
+  background: color-mix(in srgb, var(--paper) 45%, transparent);
+}
+
+.previous-issue__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.previous-issue__header h2 {
+  margin: 6px 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+
+.previous-issue__note {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.previous-issue__count {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.previous-issue .issue-content {
+  padding-top: 2px;
+}
+
+@media (max-width: 700px) {
+  .previous-issue {
+    margin-top: 38px;
+  }
+
+  .previous-issue__header {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .previous-issue__note {
+    font-size: 11px;
+  }
+}
+
 .bottom-nav {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }

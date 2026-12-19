@@ -59,6 +59,7 @@ function App() {
         {activeTab === 'feed' && (
           <IssueView
             issue={CURRENT_ISSUE}
+            previousIssue={ARCHIVE_ISSUES[0]}
             onOpenRelease={openRelease}
             onOpenArtist={openArtist}
           />
