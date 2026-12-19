@@ -4,8 +4,6 @@
 
 音乐首发日（Release Day Music）是一个静态 React 网站：按月份记录新发行，按语言和音乐人形态分类，用统一风格标签整理，并把每条作品链接到官方收听平台。网站不存放、不播放、不出售音乐。
 
-[English](README.md) · 简体中文 · [繁體中文](README.zh-TW.md)
-
 ![首发日首页](screenshots/home-desktop.png)
 
 ## 它能做什么
