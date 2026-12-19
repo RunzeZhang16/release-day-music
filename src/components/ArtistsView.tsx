@@ -75,7 +75,7 @@ export function ArtistsView({ artists, releases, onOpenArtist }: ArtistsViewProp
           <p className="eyebrow">ARTISTS / 华语独立音乐人卡片</p>
           <h1>华语独立音乐人卡片</h1>
           <p className="lede">
-            这张月账里按厂牌与发行信息标记为独立 / 自主发行的华语音乐人
+            这张月账里的华语音乐人按厂牌与发行信息标记为独立 / 自主发行；本页只展示截至当前已在本站月账中收录过至少一首作品的音乐人。
           </p>
         </div>
         <div className="band-count">
