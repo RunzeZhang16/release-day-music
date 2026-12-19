@@ -114,8 +114,7 @@ export function IssueContent({ issue, onOpenRelease, onOpenArtist }: IssueConten
       </div>
 
       <p className="filter-note">
-        华语按语言而非地区划分：国语、粤语等都属于华语；台湾、香港、新马及海外华语歌手按作品主要语言归入。乐队单列，不按语言拆分。
-        欧美分类只收英语作品，日语分类只收日语作品；两者均只收 QQ 音乐、网易云音乐、Apple Music 三处有音源的作品。平台入口只显示核对到的官方直达页，没有音源的平台不显示。
+        华语按语言而非地区划分：国语、粤语等都属于华语；台湾、香港、新马及海外华语歌手按作品主要语言归入。欧美分类只收英语作品。
       </p>
 
       {groups.length === 0 ? (
