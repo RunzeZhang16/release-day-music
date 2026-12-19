@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { useId } from 'react';
 import type { Artist } from '../data';
-import { PALETTES } from '../data';
+import { PALETTES, SITE } from '../data';
 
 interface CoverArtProps {
   artist: Artist;
@@ -189,7 +189,7 @@ export function CoverArt({ artist, compact = false, label }: CoverArtProps) {
             letterSpacing="2"
             fill={ink}
           >
-            首发日
+            {SITE.name.toUpperCase()}
           </text>
           <text
             x="378"

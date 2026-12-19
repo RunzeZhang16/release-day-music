@@ -19,7 +19,7 @@ export function Header({ activeTab, onTabChange }: HeaderProps) {
       <div className="masthead">
         <button type="button" className="brand" onClick={() => onTabChange('feed')}>
           <span className="brand__seal" aria-hidden="true">
-            首
+            {SITE.name.slice(0, 1)}
           </span>
           <span className="brand__words">
             <span className="brand__name">{SITE.name}</span>

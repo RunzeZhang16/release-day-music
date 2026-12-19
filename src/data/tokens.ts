@@ -1,7 +1,7 @@
 import type { Category, CategoryId, PaletteName, Platform, PlatformId, Style, StyleId } from './types';
 
 export const SITE = {
-  name: '首发日',
+  name: 'Release Day Music',
   tagline: '华语 + 欧美 + 日语新歌月账',
 };
 
