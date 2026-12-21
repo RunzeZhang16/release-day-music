@@ -1,4 +1,54 @@
 {
   "version": 1,
-  "artists": []
+  "artists": [
+    {
+      "id": "auto-aae710ef7e51",
+      "name": "陈慧琳",
+      "shortName": "陈慧琳",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "粤语",
+        "女歌手",
+        "流行"
+      ],
+      "bio": "陈慧琳是华语女歌手，以粤语流行作品为主，此次推出单曲《罪过》，延续其流行演唱路线。",
+      "mark": "陈",
+      "palette": "sand",
+      "motif": "arch"
+    },
+    {
+      "id": "auto-43de67ca29f0",
+      "name": "黄龄",
+      "shortName": "黄龄",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "黄龄是华语女歌手，以国语流行作品为主，此次发行单曲《红白》，风格偏向流行。",
+      "mark": "黄",
+      "palette": "lilac",
+      "motif": "type"
+    },
+    {
+      "id": "auto-9f5aa22e8648",
+      "name": "简弘亦",
+      "shortName": "简弘亦",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "国语",
+        "流行",
+        "民谣"
+      ],
+      "bio": "华语男歌手简弘亦的专辑《虚荣广场》，以国语演唱，曲目涵盖流行与民谣气质，呈现生活化的叙事与抒情。",
+      "mark": "简",
+      "palette": "ink",
+      "motif": "waves"
+    }
+  ]
 }

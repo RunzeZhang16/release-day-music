@@ -1,4 +1,105 @@
 {
   "version": 1,
-  "releases": []
+  "releases": [
+    {
+      "id": "auto-414840583",
+      "artistId": "auto-43de67ca29f0",
+      "title": "红白",
+      "type": "单曲",
+      "date": "2026-12-21",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：Snowboom Music；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=414840583"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=414840583",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110229061",
+        "apple": "https://music.apple.com/cn/album/%E7%BA%A2%E7%99%BD-single/6844931745?uo=4"
+      }
+    },
+    {
+      "id": "auto-415095124",
+      "artistId": "auto-9f5aa22e8648",
+      "title": "虚荣广场",
+      "type": "专辑",
+      "date": "2026-12-21",
+      "category": "mandarin-male",
+      "styles": [
+        "pop",
+        "folk"
+      ],
+      "editorNote": "专辑，全 15 首；网易云音乐标注发行：StreetVoice/环球动音；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "Intro",
+        "未来",
+        "晚风吹",
+        "我年轻时候的朋友们",
+        "广州的夏天",
+        "金黄",
+        "虚荣广场",
+        "糟糕的一天",
+        "Interlude",
+        "最近不想唱情歌",
+        "废物",
+        "那就这么著",
+        "Interlude：罗冲围的雨夜",
+        "没人写过的歌",
+        "哎哟咧 他在风里摇咧"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415095124"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415095124",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110038117",
+        "apple": "https://music.apple.com/cn/album/%E8%99%9B%E6%A6%AE%E5%BB%A3%E5%A0%B4/6850141994?uo=4"
+      }
+    },
+    {
+      "id": "auto-415649567",
+      "artistId": "auto-aae710ef7e51",
+      "title": "罪过",
+      "type": "单曲",
+      "date": "2026-12-21",
+      "category": "cantonese-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：Universal Music Ltd.；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415649567"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415649567",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110373279",
+        "apple": "https://music.apple.com/cn/album/%E7%BD%AA%E9%81%8E-single/6846971262?uo=4"
+      }
+    },
+    {
+      "id": "auto-qq-110578630",
+      "artistId": "luzhuo",
+      "title": "Falling",
+      "type": "单曲",
+      "date": "2026-12-21",
+      "category": "mandarin-male",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；QQ 音乐标注发行：独立发行；QQ 音乐 可听。",
+      "source": {
+        "label": "QQ 音乐 · 自动检索",
+        "url": "https://y.qq.com/n/ryqq_v2/albumDetail/110578630"
+      },
+      "links": {
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110578630"
+      }
+    }
+  ]
 }
