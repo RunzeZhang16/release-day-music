@@ -49,6 +49,85 @@
       "mark": "简",
       "palette": "ink",
       "motif": "waves"
+    },
+    {
+      "id": "auto-78988010b890",
+      "name": "R.E.D",
+      "shortName": "R.E.D",
+      "kind": "band",
+      "tags": [
+        "华语乐队",
+        "流行",
+        "单曲"
+      ],
+      "bio": "R.E.D 是一支以乐队名义发布作品的华语组合，这首单曲《想见你而已》走流行路线，旋律直白、主题围绕想念与相见。",
+      "mark": "R",
+      "palette": "ember",
+      "motif": "rings"
+    },
+    {
+      "id": "auto-d02398b2fffc",
+      "name": "海来阿木",
+      "shortName": "海来阿木",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "流行",
+        "民谣"
+      ],
+      "bio": "海来阿木是华语男歌手，作品以国语演唱，风格偏流行与民谣，旋律质朴、情感真挚。",
+      "mark": "海",
+      "palette": "sky",
+      "motif": "grid"
+    },
+    {
+      "id": "auto-1ff252c626a1",
+      "name": "熊美玲",
+      "shortName": "熊美玲",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "熊美玲是华语女歌手，以国语演唱为主，作品风格偏向流行。此次发布单曲《心之所向》，延续其流行歌曲的创作方向。",
+      "mark": "熊",
+      "palette": "lilac",
+      "motif": "waves"
+    },
+    {
+      "id": "auto-448fba6efca8",
+      "name": "薛之谦",
+      "shortName": "薛之谦",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "薛之谦是华语男歌手，以国语流行歌曲为主要创作方向，作品多围绕情感与生活主题展开。",
+      "mark": "薛",
+      "palette": "cream",
+      "motif": "arch"
+    },
+    {
+      "id": "auto-1b21d7051e04",
+      "name": "周笔畅",
+      "shortName": "周笔畅",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "周笔畅是华语女歌手，以国语流行作品为主，此次发布单曲《修·休》。",
+      "mark": "周",
+      "palette": "ink",
+      "motif": "stripes"
     }
   ]
 }
