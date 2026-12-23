@@ -128,6 +128,146 @@
       "mark": "周",
       "palette": "ink",
       "motif": "stripes"
+    },
+    {
+      "id": "auto-7b601f1b8980",
+      "name": "艾热 AIR",
+      "shortName": "艾热",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "说唱",
+        "国语",
+        "新疆"
+      ],
+      "bio": "艾热 AIR 是华语说唱歌手，以国语嘻哈作品为主，作品名《大过年就喝大乌苏》延续其说唱风格。",
+      "mark": "艾",
+      "palette": "ink",
+      "motif": "rings"
+    },
+    {
+      "id": "auto-ead2c2e85cb9",
+      "name": "HowZ",
+      "shortName": "HowZ",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语",
+        "男歌手",
+        "单曲"
+      ],
+      "bio": "HowZ 是华语个人音乐人，以国语演唱为主，作品《Clarity》为单曲，风格偏流行。",
+      "mark": "H",
+      "palette": "blue",
+      "motif": "waves"
+    },
+    {
+      "id": "auto-58fbb35a2556",
+      "name": "洛天依",
+      "shortName": "洛天依",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "虚拟歌手",
+        "国语",
+        "单曲"
+      ],
+      "bio": "洛天依是华语虚拟歌手，以国语演唱为主，作品风格偏流行，这首单曲《你说下雪的时候》为独立发行。",
+      "mark": "洛",
+      "palette": "sky",
+      "motif": "grid"
+    },
+    {
+      "id": "auto-b3b94611d22d",
+      "name": "幾田りら",
+      "shortName": "幾田りら",
+      "kind": "solo",
+      "tags": [
+        "日语",
+        "个人歌手",
+        "流行"
+      ],
+      "bio": "幾田りら是日语个人音乐人，以个人名义发布作品，风格以流行演唱为主。",
+      "mark": "幾",
+      "palette": "lime",
+      "motif": "stripes"
+    },
+    {
+      "id": "auto-531ec13c3deb",
+      "name": "MAN WITH A MISSION",
+      "shortName": "MAN WITH A MISSION",
+      "kind": "band",
+      "tags": [
+        "日语乐队",
+        "摇滚",
+        "流行"
+      ],
+      "bio": "日本乐队 MAN WITH A MISSION 的专辑《The Circus》，以日语与英语演唱，风格融合摇滚与流行，收录十三首曲目。",
+      "mark": "M",
+      "palette": "lime",
+      "motif": "type"
+    },
+    {
+      "id": "auto-45821a6e76a9",
+      "name": "LIL LEAGUE from EXILE TRIBE",
+      "shortName": "LIL LEAGUE",
+      "kind": "band",
+      "tags": [
+        "日本",
+        "男团",
+        "流行",
+        "嘻哈"
+      ],
+      "bio": "日本男子组合 LIL LEAGUE from EXILE TRIBE，以流行与嘻哈元素见长，本次发行单曲《BAD BOYS》。",
+      "mark": "L",
+      "palette": "clay",
+      "motif": "waves"
+    },
+    {
+      "id": "auto-07d4663007e2",
+      "name": "澤野弘之",
+      "shortName": "澤野弘之",
+      "kind": "solo",
+      "tags": [
+        "日本音乐人",
+        "配乐",
+        "电子",
+        "摇滚"
+      ],
+      "bio": "日本个人音乐人澤野弘之，以电子与摇滚融合的器乐编曲见长，作品多具强烈戏剧张力。",
+      "mark": "澤",
+      "palette": "lilac",
+      "motif": "sun"
+    },
+    {
+      "id": "auto-c4ed14e2020d",
+      "name": "LiSA",
+      "shortName": "LiSA",
+      "kind": "solo",
+      "tags": [
+        "日语",
+        "动漫歌曲",
+        "流行摇滚"
+      ],
+      "bio": "日本个人音乐人LiSA，以日语演唱为主，作品风格偏向流行与摇滚，常与动画作品关联。",
+      "mark": "L",
+      "palette": "sky",
+      "motif": "blocks"
+    },
+    {
+      "id": "auto-8625edf98728",
+      "name": "Ado",
+      "shortName": "Ado",
+      "kind": "solo",
+      "tags": [
+        "日语",
+        "翻唱",
+        "流行"
+      ],
+      "bio": "日本个人歌手Ado的翻唱专辑，收录九首日语及外语曲目，以流行与摇滚风格为主。",
+      "mark": "A",
+      "palette": "sand",
+      "motif": "blocks"
     }
   ]
 }

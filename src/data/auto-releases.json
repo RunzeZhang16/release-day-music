@@ -2,6 +2,227 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-617069203",
+      "artistId": "auto-7b601f1b8980",
+      "title": "大过年就喝大乌苏",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "mandarin-male",
+      "styles": [
+        "hip-hop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：种梦音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617069203"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617069203",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110576740",
+        "apple": "https://music.apple.com/cn/album/%E5%A4%A7%E8%BF%87%E5%B9%B4%E5%B0%B1%E5%96%9D%E5%A4%A7%E4%B9%8C%E8%8B%8F-single/6849011534?uo=4"
+      }
+    },
+    {
+      "id": "auto-616331138",
+      "artistId": "auto-58fbb35a2556",
+      "title": "你说下雪的时候",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：独立发行；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=616331138"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=616331138",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110563675",
+        "apple": "https://music.apple.com/cn/album/%E4%BD%A0%E8%AF%B4%E4%B8%8B%E9%9B%AA%E7%9A%84%E6%97%B6%E5%80%99-single/6850099579?uo=4"
+      }
+    },
+    {
+      "id": "auto-414503759",
+      "artistId": "auto-c4ed14e2020d",
+      "title": "誰我為",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "japanese-solo",
+      "styles": [
+        "pop",
+        "rock"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：索尼音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=414503759"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=414503759",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/109773398",
+        "apple": "https://music.apple.com/cn/album/%E8%AA%B0%E6%88%91%E7%82%BA-single/6844523920?uo=4"
+      }
+    },
+    {
+      "id": "auto-617091391",
+      "artistId": "auto-8625edf98728",
+      "title": "Adoの歌ってみたアルバム その２",
+      "type": "专辑",
+      "date": "2026-12-23",
+      "category": "japanese-solo",
+      "styles": [
+        "pop",
+        "rock"
+      ],
+      "editorNote": "专辑，全 9 首；网易云音乐标注发行：Universal Music LLC；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "カワキヲアメク",
+        "妄想疾患■ガール",
+        "くちばしにチェリー",
+        "みなごろし",
+        "Enter Sandman",
+        "La Gata Bajo La Lluvia",
+        "夏夜のマジック",
+        "アンノウン・マザーグース",
+        "Fairytale,"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617091391"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617091391",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110859899",
+        "apple": "https://music.apple.com/cn/album/ados-utattemita-album-2/6842235308?uo=4"
+      }
+    },
+    {
+      "id": "auto-415955845",
+      "artistId": "auto-45821a6e76a9",
+      "title": "BAD BOYS",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "japanese-band",
+      "styles": [
+        "pop",
+        "hip-hop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：(P)2026 AVEX MUSIC CREATIVE INC.；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415955845"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415955845",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110579823",
+        "apple": "https://music.apple.com/cn/album/bad-boys-single/6839497699?uo=4"
+      }
+    },
+    {
+      "id": "auto-413728869",
+      "artistId": "auto-ead2c2e85cb9",
+      "title": "Clarity",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "mandarin-male",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：StreetVoice/Light House；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=413728869"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=413728869",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/109456153",
+        "apple": "https://music.apple.com/cn/album/clarity-single/6847035321?uo=4"
+      }
+    },
+    {
+      "id": "auto-415670000",
+      "artistId": "auto-b3b94611d22d",
+      "title": "haze",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "japanese-solo",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：幾田りら；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415670000"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415670000",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110273073",
+        "apple": "https://music.apple.com/cn/album/haze-single/6847280968?uo=4"
+      }
+    },
+    {
+      "id": "auto-413391029",
+      "artistId": "auto-531ec13c3deb",
+      "title": "The Circus",
+      "type": "专辑",
+      "date": "2026-12-23",
+      "category": "japanese-band",
+      "styles": [
+        "rock",
+        "pop"
+      ],
+      "editorNote": "专辑，全 13 首；网易云音乐标注发行：索尼音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "The Circus",
+        "Turn The Tables",
+        "Firestarter",
+        "一閃",
+        "Highlights",
+        "絆ノ奇跡",
+        "A Ok",
+        "ONE",
+        "The Animals",
+        "The Endroll",
+        "Break it Down",
+        "Against the Kings and Gods",
+        "Nothing to Lose"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=413391029"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=413391029",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/109254876",
+        "apple": "https://music.apple.com/cn/album/the-circus/6841952164?uo=4"
+      }
+    },
+    {
+      "id": "auto-414284513",
+      "artistId": "auto-07d4663007e2",
+      "title": "UN-APEX",
+      "type": "单曲",
+      "date": "2026-12-23",
+      "category": "japanese-solo",
+      "styles": [
+        "electronic",
+        "rock",
+        "instrumental"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：索尼音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=414284513"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=414284513",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/109679382",
+        "apple": "https://music.apple.com/cn/album/un-apex-single/6843937236?uo=4"
+      }
+    },
+    {
       "id": "auto-616920871",
       "artistId": "auto-448fba6efca8",
       "title": "农民与土地",
