@@ -268,6 +268,52 @@
       "mark": "A",
       "palette": "sand",
       "motif": "blocks"
+    },
+    {
+      "id": "auto-83d053cb36a4",
+      "name": "风华音纪",
+      "shortName": "风华音纪",
+      "kind": "band",
+      "tags": [
+        "华语",
+        "古风",
+        "单曲"
+      ],
+      "bio": "风华音纪是以乐队名义发布华语作品的音乐组合，单曲《霜雪待相逢》呈现流行风格，带有古风意境。",
+      "mark": "风",
+      "palette": "lime",
+      "motif": "rings"
+    },
+    {
+      "id": "auto-175eefce9c96",
+      "name": "ONER",
+      "shortName": "ONER",
+      "kind": "band",
+      "tags": [
+        "华语",
+        "男团",
+        "流行"
+      ],
+      "bio": "ONER 是以团体名义发布华语作品的组合，这张专辑以流行电子风格为主，曲目带有热带水果与丛林意象。",
+      "mark": "O",
+      "palette": "lime",
+      "motif": "type"
+    },
+    {
+      "id": "auto-62575046982e",
+      "name": "许哲珮",
+      "shortName": "许哲珮",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "许哲珮是华语女歌手，以国语演唱为主，作品风格偏向流行，本次发布单曲《Litte Wishing Star》。",
+      "mark": "许",
+      "palette": "sand",
+      "motif": "arch"
     }
   ]
 }

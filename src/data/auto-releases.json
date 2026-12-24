@@ -2,6 +2,100 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-617076470",
+      "artistId": "auto-83d053cb36a4",
+      "title": "霜雪待相逢",
+      "type": "单曲",
+      "date": "2026-12-24",
+      "category": "band",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：猛犸文化；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617076470"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617076470",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110851260",
+        "apple": "https://music.apple.com/cn/album/%E9%9C%9C%E9%9B%AA%E5%BE%85%E7%9B%B8%E9%80%A2-single/6850220740?uo=4"
+      }
+    },
+    {
+      "id": "auto-qq-111029092",
+      "artistId": "auto-58fbb35a2556",
+      "title": "忘川花开花落",
+      "type": "单曲",
+      "date": "2026-12-24",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；QQ 音乐标注发行：天诗音乐；QQ 音乐 可听。",
+      "source": {
+        "label": "QQ 音乐 · 自动检索",
+        "url": "https://y.qq.com/n/ryqq_v2/albumDetail/111029092"
+      },
+      "links": {
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111029092"
+      }
+    },
+    {
+      "id": "auto-416188573",
+      "artistId": "auto-62575046982e",
+      "title": "Litte Wishing Star",
+      "type": "单曲",
+      "date": "2026-12-24",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：发现梦想；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=416188573"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=416188573",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110960110",
+        "apple": "https://music.apple.com/cn/album/litte-wishing-star-single/6850148565?uo=4"
+      }
+    },
+    {
+      "id": "auto-416159530",
+      "artistId": "auto-175eefce9c96",
+      "title": "Sweet Punch",
+      "type": "专辑",
+      "date": "2026-12-24",
+      "category": "band",
+      "styles": [
+        "pop",
+        "electronic"
+      ],
+      "editorNote": "专辑，全 9 首；网易云音乐标注发行：坤音娱乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "INTRO - Crazy Jungle",
+        "木瓜",
+        "冰椰",
+        "芭乐",
+        "月光之泪",
+        "红",
+        "黑刺D200",
+        "禁果",
+        "OUTRO - Fade to Canopy"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=416159530"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=416159530",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110470333",
+        "apple": "https://music.apple.com/cn/album/sweet-punch/6848569321?uo=4"
+      }
+    },
+    {
       "id": "auto-617069203",
       "artistId": "auto-7b601f1b8980",
       "title": "大过年就喝大乌苏",
