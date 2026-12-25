@@ -2,6 +2,154 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-617305606",
+      "artistId": "auto-ab85635a7f7a",
+      "title": "笨拙的冬",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-male",
+      "styles": [
+        "hip-hop",
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：沙一汀EL工作室；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617305606"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617305606",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110951284",
+        "apple": "https://music.apple.com/cn/album/%E7%AC%A8%E6%8B%99%E7%9A%84%E5%86%AC-single/6851074606?uo=4"
+      }
+    },
+    {
+      "id": "auto-415989578",
+      "artistId": "auto-83d053cb36a4",
+      "title": "错辰",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "band",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：猛犸文化；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415989578"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415989578",
+        "qq": "https://y.qq.com/n/ryqq_v2/songDetail/0045aGgW1NDD76",
+        "apple": "https://music.apple.com/cn/album/%E9%94%99%E8%BE%B0-single/6845940837?uo=4"
+      }
+    },
+    {
+      "id": "auto-617306963",
+      "artistId": "auto-25be0441b8d7",
+      "title": "耿耿于怀",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：云海娱乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617306963"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617306963",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110953181",
+        "apple": "https://music.apple.com/cn/album/%E8%80%BF%E8%80%BF%E4%BA%8E%E6%80%80-single/6851539962?uo=4"
+      }
+    },
+    {
+      "id": "auto-617072994",
+      "artistId": "auto-b39f81892005",
+      "title": "嘉义",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-male",
+      "styles": [
+        "folk"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：滚石唱片；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617072994"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617072994",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110786024",
+        "apple": "https://music.apple.com/cn/album/%E5%98%89%E7%BE%A9-single/6837138986?uo=4"
+      }
+    },
+    {
+      "id": "auto-616992029",
+      "artistId": "auto-878fdcc6e4c9",
+      "title": "女刃·我推的歌",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：华纳音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=616992029"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=616992029",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110872051",
+        "apple": "https://music.apple.com/cn/album/nv-ren-wo-tui-de-ge-single/6848979032?uo=4"
+      }
+    },
+    {
+      "id": "auto-416200597",
+      "artistId": "auto-e17a12348349",
+      "title": "其实我最爱你了",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：太声文化；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=416200597"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=416200597",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110580519",
+        "apple": "https://music.apple.com/cn/album/%E5%85%B6%E5%AE%9E%E6%88%91%E6%9C%80%E7%88%B1%E4%BD%A0%E4%BA%86-single/6851017044?uo=4"
+      }
+    },
+    {
+      "id": "auto-616913145",
+      "artistId": "auto-b527b5f8d1da",
+      "title": "说教·我推的歌",
+      "type": "单曲",
+      "date": "2026-12-25",
+      "category": "mandarin-male",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：讯飞音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=616913145"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=616913145",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110795210",
+        "apple": "https://music.apple.com/cn/album/%E8%AF%B4%E6%95%99-%E6%88%91%E6%8E%A8%E7%9A%84%E6%AD%8C-single/6850654171?uo=4"
+      }
+    },
+    {
       "id": "auto-617076470",
       "artistId": "auto-83d053cb36a4",
       "title": "霜雪待相逢",

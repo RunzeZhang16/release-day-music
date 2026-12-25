@@ -314,6 +314,102 @@
       "mark": "许",
       "palette": "sand",
       "motif": "arch"
+    },
+    {
+      "id": "auto-25be0441b8d7",
+      "name": "叶炫清",
+      "shortName": "叶炫清",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女声",
+        "流行",
+        "单曲"
+      ],
+      "bio": "叶炫清是华语国语女歌手，以流行演唱为主，作品《耿耿于怀》为单曲，风格偏向抒情流行。",
+      "mark": "叶",
+      "palette": "forest",
+      "motif": "type"
+    },
+    {
+      "id": "auto-e17a12348349",
+      "name": "OneOne",
+      "shortName": "OneOne",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "流行",
+        "单曲"
+      ],
+      "bio": "OneOne 是华语女歌手，以国语流行演唱为主，作品《其实我最爱你了》为单曲，风格偏向流行抒情。",
+      "mark": "O",
+      "palette": "clay",
+      "motif": "waves"
+    },
+    {
+      "id": "auto-ab85635a7f7a",
+      "name": "沙一汀EL",
+      "shortName": "沙一汀EL",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "说唱",
+        "国语"
+      ],
+      "bio": "沙一汀EL，华语男歌手，作品以说唱为主，兼有流行元素，本次发行单曲《笨拙的冬》。",
+      "mark": "沙",
+      "palette": "ink",
+      "motif": "blocks"
+    },
+    {
+      "id": "auto-b527b5f8d1da",
+      "name": "姚六一",
+      "shortName": "姚六一",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "姚六一，华语男歌手，以国语流行作品为主，单曲《说教·我推的歌》由讯飞音乐发行。",
+      "mark": "姚",
+      "palette": "forest",
+      "motif": "arch"
+    },
+    {
+      "id": "auto-b39f81892005",
+      "name": "廖士贤",
+      "shortName": "廖士贤",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "国语",
+        "民谣"
+      ],
+      "bio": "廖士贤是华语男歌手，以国语演唱，作品《嘉义》呈现民谣取向，由滚石唱片发行。",
+      "mark": "廖",
+      "palette": "lime",
+      "motif": "arch"
+    },
+    {
+      "id": "auto-878fdcc6e4c9",
+      "name": "项睿娴",
+      "shortName": "项睿娴",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "项睿娴是华语女歌手，以国语演唱为主，作品风格偏向流行，单曲《女刃·我推的歌》由华纳音乐发行。",
+      "mark": "项",
+      "palette": "ink",
+      "motif": "arch"
     }
   ]
 }
