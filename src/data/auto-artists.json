@@ -410,6 +410,22 @@
       "mark": "项",
       "palette": "ink",
       "motif": "arch"
+    },
+    {
+      "id": "auto-4efc0fc82cad",
+      "name": "江辰",
+      "shortName": "江辰",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "江辰是华语男歌手，以国语演唱为主，作品《杰作》为流行风格单曲，由幻梦音乐发行。",
+      "mark": "江",
+      "palette": "blue",
+      "motif": "sun"
     }
   ]
 }
