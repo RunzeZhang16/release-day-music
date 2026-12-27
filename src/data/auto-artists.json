@@ -426,6 +426,37 @@
       "mark": "江",
       "palette": "blue",
       "motif": "sun"
+    },
+    {
+      "id": "auto-8c50d3fff202",
+      "name": "张艺兴",
+      "shortName": "张艺兴",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "流行",
+        "嘻哈"
+      ],
+      "bio": "张艺兴是华语男歌手，以国语作品为主，风格融合流行与嘻哈元素，此次发布单曲《规矩（RULES）》。",
+      "mark": "张",
+      "palette": "cream",
+      "motif": "rings"
+    },
+    {
+      "id": "auto-2f73eea4a9ce",
+      "name": "Alan Walker",
+      "shortName": "Alan Walker",
+      "kind": "solo",
+      "tags": [
+        "电子",
+        "DJ",
+        "欧美"
+      ],
+      "bio": "Alan Walker 是欧美电子音乐人，以电子舞曲风格著称。本作为《Alone》的 EP，收录原曲、器乐混音与弦乐版本。",
+      "mark": "A",
+      "palette": "lime",
+      "motif": "grid"
     }
   ]
 }

@@ -2,6 +2,82 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-616375060",
+      "artistId": "auto-8c50d3fff202",
+      "title": "规矩（RULES）",
+      "type": "单曲",
+      "date": "2026-12-27",
+      "category": "mandarin-male",
+      "styles": [
+        "pop",
+        "hip-hop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：讯飞音乐×Columbia Records China×深声不息；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=616375060"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=616375060",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110552979",
+        "apple": "https://music.apple.com/cn/album/%E8%A7%84%E7%9F%A9-rules-single/6848926750?uo=4"
+      }
+    },
+    {
+      "id": "auto-617495802",
+      "artistId": "zhang-qiang",
+      "title": "三斤十块",
+      "type": "专辑",
+      "date": "2026-12-27",
+      "category": "mandarin-female",
+      "styles": [
+        "pop",
+        "retro"
+      ],
+      "editorNote": "专辑，全 5 首；网易云音乐标注发行：北京力群芬芳文化发展有限公司；网易云音乐 可听。",
+      "tracks": [
+        "三斤十块",
+        "黄昏的高速公路",
+        "真空地带",
+        "我要带你去海边",
+        "你是一件艺术品"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617495802"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617495802"
+      }
+    },
+    {
+      "id": "auto-416046710",
+      "artistId": "auto-2f73eea4a9ce",
+      "title": "Alone - in Unity",
+      "type": "EP",
+      "date": "2026-12-27",
+      "category": "western-solo",
+      "styles": [
+        "electronic"
+      ],
+      "editorNote": "EP，全 4 首；网易云音乐标注发行：索尼音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "Alone - in Unity",
+        "Alone",
+        "Alone (Instrumental Remix)",
+        "Alone (Restrung)"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=416046710"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=416046710",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110420527",
+        "apple": "https://music.apple.com/cn/album/alone-in-unity-ep/6848094548?uo=4"
+      }
+    },
+    {
       "id": "auto-616897088",
       "artistId": "auto-4efc0fc82cad",
       "title": "杰作",
