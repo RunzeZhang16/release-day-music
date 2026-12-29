@@ -2,6 +2,25 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-qq-111256876",
+      "artistId": "auto-58fbb35a2556",
+      "title": "我倒在血泊之中",
+      "type": "单曲",
+      "date": "2026-12-29",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；QQ 音乐标注发行：小楠音乐；QQ 音乐 可听。",
+      "source": {
+        "label": "QQ 音乐 · 自动检索",
+        "url": "https://y.qq.com/n/ryqq_v2/albumDetail/111256876"
+      },
+      "links": {
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111256876"
+      }
+    },
+    {
       "id": "auto-qq-111278501",
       "artistId": "auto-58fbb35a2556",
       "title": "梦间彼岸花",
