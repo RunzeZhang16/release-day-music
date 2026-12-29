@@ -2,6 +2,96 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-qq-111278501",
+      "artistId": "auto-58fbb35a2556",
+      "title": "梦间彼岸花",
+      "type": "单曲",
+      "date": "2026-12-28",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；QQ 音乐标注发行：天水星艺；QQ 音乐 可听。",
+      "source": {
+        "label": "QQ 音乐 · 自动检索",
+        "url": "https://y.qq.com/n/ryqq_v2/albumDetail/111278501"
+      },
+      "links": {
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111278501"
+      }
+    },
+    {
+      "id": "auto-617446298",
+      "artistId": "auto-2239350fb9a2",
+      "title": "我给你",
+      "type": "单曲",
+      "date": "2026-12-28",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：易翔禾/百沐娱乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=617446298"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=617446298",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111005423",
+        "apple": "https://music.apple.com/cn/album/%E6%88%91%E7%BB%99%E4%BD%A0-single/6851823069?uo=4"
+      }
+    },
+    {
+      "id": "auto-616898240",
+      "artistId": "auto-7a26620c24f1",
+      "title": "ONE岁",
+      "type": "单曲",
+      "date": "2026-12-28",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：滚石唱片；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=616898240"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=616898240",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110786417",
+        "apple": "https://music.apple.com/cn/album/one%E6%AD%B2-single/6844325709?uo=4"
+      }
+    },
+    {
+      "id": "auto-qq-111088356",
+      "artistId": "sammi",
+      "title": "Power of Love",
+      "type": "专辑",
+      "date": "2026-12-28",
+      "category": "cantonese-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "专辑，全 7 首；QQ 音乐标注发行：寰亚音乐；QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "陨石与地球",
+        "一场自我对话",
+        "错过就是十亿年",
+        "Let go (Live Version)",
+        "心结",
+        "你以为我是什么人",
+        "星秀传说 [feat. 尖东夜王] (Shine一次 Version)"
+      ],
+      "source": {
+        "label": "QQ 音乐 · 自动检索",
+        "url": "https://y.qq.com/n/ryqq_v2/albumDetail/111088356"
+      },
+      "links": {
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111088356",
+        "apple": "https://music.apple.com/cn/album/power-of-love/6839147878?uo=4"
+      }
+    },
+    {
       "id": "auto-616375060",
       "artistId": "auto-8c50d3fff202",
       "title": "规矩（RULES）",

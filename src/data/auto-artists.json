@@ -457,6 +457,38 @@
       "mark": "A",
       "palette": "lime",
       "motif": "grid"
+    },
+    {
+      "id": "auto-2239350fb9a2",
+      "name": "张瑶",
+      "shortName": "张瑶",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "流行",
+        "单曲"
+      ],
+      "bio": "张瑶是华语女歌手，以国语流行作品为主，新单曲《我给你》延续其流行演唱路线。",
+      "mark": "张",
+      "palette": "rose",
+      "motif": "stripes"
+    },
+    {
+      "id": "auto-7a26620c24f1",
+      "name": "田心蕾",
+      "shortName": "田心蕾",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "国语",
+        "流行"
+      ],
+      "bio": "田心蕾是华语女歌手，以国语演唱为主，作品风格偏向流行，单曲《ONE岁》由滚石唱片发行。",
+      "mark": "田",
+      "palette": "sand",
+      "motif": "type"
     }
   ]
 }
