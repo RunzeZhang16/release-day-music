@@ -489,6 +489,52 @@
       "mark": "田",
       "palette": "sand",
       "motif": "type"
+    },
+    {
+      "id": "auto-17e6db6decde",
+      "name": "ODD陈思键",
+      "shortName": "ODD陈思键",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "单曲"
+      ],
+      "bio": "ODD陈思键是华语男歌手，以国语演唱为主，作品《同一道菜》为单曲，风格偏流行。",
+      "mark": "O",
+      "palette": "lime",
+      "motif": "type"
+    },
+    {
+      "id": "auto-b5968729ef47",
+      "name": "孙恩盛",
+      "shortName": "孙恩盛",
+      "kind": "solo",
+      "gender": "male",
+      "tags": [
+        "华语男歌手",
+        "单曲"
+      ],
+      "bio": "孙恩盛是华语男歌手，以国语作品为主，2026年发行单曲《Dark Tide》，风格偏流行。",
+      "mark": "孙",
+      "palette": "forest",
+      "motif": "type"
+    },
+    {
+      "id": "auto-f0e9686cb71d",
+      "name": "AniTa 妮塔",
+      "shortName": "AniTa 妮塔",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "流行",
+        "单曲"
+      ],
+      "bio": "AniTa 妮塔是华语女歌手，以国语流行作品为主，单曲《ANY TOP》由滚石唱片发行。",
+      "mark": "A",
+      "palette": "ember",
+      "motif": "stripes"
     }
   ]
 }
