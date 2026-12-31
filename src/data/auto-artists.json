@@ -535,6 +535,38 @@
       "mark": "A",
       "palette": "ember",
       "motif": "stripes"
+    },
+    {
+      "id": "auto-5a602a6c8328",
+      "name": "吴莫愁",
+      "shortName": "吴莫愁",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "流行",
+        "单曲"
+      ],
+      "bio": "吴莫愁是华语女歌手，以国语流行作品为主。本次单曲《默默想念你》邀请高仿双胞胎合作，呈现流行演唱风格。",
+      "mark": "吴",
+      "palette": "blue",
+      "motif": "rings"
+    },
+    {
+      "id": "auto-cc8743026318",
+      "name": "刘珂矣",
+      "shortName": "刘珂矣",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "国语",
+        "女声",
+        "古风"
+      ],
+      "bio": "刘珂矣，华语女歌手，以国语演唱为主，作品风格偏流行与民谣，声线温婉，常带古风意韵。",
+      "mark": "刘",
+      "palette": "ember",
+      "motif": "arch"
     }
   ]
 }

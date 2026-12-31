@@ -2,6 +2,84 @@
   "version": 1,
   "releases": [
     {
+      "id": "auto-415970368",
+      "artistId": "zhou-chuanxiong",
+      "title": "川流不息",
+      "type": "专辑",
+      "date": "2026-12-31",
+      "category": "mandarin-male",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "专辑，全 12 首；网易云音乐标注发行：索尼音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "tracks": [
+        "再遇见",
+        "相见恨早",
+        "秋天的海",
+        "Loving U",
+        "伤心快乐的时差",
+        "后知后觉",
+        "琥珀色的情话",
+        "烟雨平生",
+        "绿豆沙",
+        "爱得太深",
+        "在川流不息的路口",
+        "醒时歌"
+      ],
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=415970368"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=415970368",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/110491694",
+        "apple": "https://music.apple.com/hk/album/%E5%B7%9D%E6%B5%81%E4%B8%8D%E6%81%AF/6848039275?uo=4"
+      }
+    },
+    {
+      "id": "auto-618068135",
+      "artistId": "auto-5a602a6c8328",
+      "title": "默默想念你（feat.高仿双胞胎）",
+      "type": "单曲",
+      "date": "2026-12-31",
+      "category": "mandarin-female",
+      "styles": [
+        "pop"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：诚利千代；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=618068135"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=618068135",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111232540",
+        "apple": "https://music.apple.com/cn/album/%E9%BB%98%E9%BB%98%E6%83%B3%E5%BF%B5%E4%BD%A0-feat-%E9%AB%98%E4%BB%BF%E5%8F%8C%E8%83%9E%E8%83%8E-single/6854092065?uo=4"
+      }
+    },
+    {
+      "id": "auto-618262847",
+      "artistId": "auto-cc8743026318",
+      "title": "迎风客",
+      "type": "单曲",
+      "date": "2026-12-31",
+      "category": "mandarin-female",
+      "styles": [
+        "pop",
+        "folk"
+      ],
+      "editorNote": "单曲；网易云音乐标注发行：慕音乐；网易云音乐、QQ 音乐、Apple Music 可听。",
+      "source": {
+        "label": "网易云音乐 · 自动检索",
+        "url": "https://music.163.com/#/album?id=618262847"
+      },
+      "links": {
+        "netease": "https://music.163.com/#/album?id=618262847",
+        "qq": "https://y.qq.com/n/ryqq_v2/albumDetail/111321033",
+        "apple": "https://music.apple.com/cn/album/%E8%BF%8E%E9%A3%8E%E5%AE%A2-single/6853594494?uo=4"
+      }
+    },
+    {
       "id": "auto-617665028",
       "artistId": "auto-17e6db6decde",
       "title": "同一道菜",
