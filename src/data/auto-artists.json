@@ -567,6 +567,38 @@
       "mark": "刘",
       "palette": "ember",
       "motif": "arch"
+    },
+    {
+      "id": "auto-f41e014b3ed9",
+      "name": "张碧晨",
+      "shortName": "张碧晨",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女歌手",
+        "流行",
+        "单曲"
+      ],
+      "bio": "张碧晨是华语女歌手，以国语流行演唱为主，新单曲《生疏》延续其抒情流行路线。",
+      "mark": "张",
+      "palette": "sky",
+      "motif": "type"
+    },
+    {
+      "id": "auto-50870cc3b132",
+      "name": "叶禹含",
+      "shortName": "叶禹含",
+      "kind": "solo",
+      "gender": "female",
+      "tags": [
+        "华语女声",
+        "独立",
+        "EP"
+      ],
+      "bio": "叶禹含的EP《一支歌和几件事情》收录五首作品，以华语演唱，风格偏流行与民谣，整体呈现个人化的独立创作气质。",
+      "mark": "叶",
+      "palette": "cream",
+      "motif": "arch"
     }
   ]
 }
